@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Face avant automobile et phares LED</title>
+  <desc id="desc">Illustration technique rouge et blanche d'une voiture avec ses deux phares allumes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eef1f5"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff3b30"/><stop offset="1" stop-color="#b80012"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <path d="M0 545 1200 410v290H0z" fill="#e2e6eb"/>
+  <path d="M225 422c43-147 117-234 212-269 90-33 236-33 326 0 95 35 169 122 212 269l56 33-20 119H189l-20-119z" fill="#1c2026"/>
+  <path d="M342 322c41-94 91-136 151-155 60-18 154-18 214 0 60 19 110 61 151 155-166-33-350-33-516 0z" fill="#313842"/>
+  <path d="M367 304c38-74 80-105 135-121 55-15 141-15 196 0 55 16 97 47 135 121-150-25-316-25-466 0z" fill="#bdc4cc" opacity=".72"/>
+  <ellipse cx="335" cy="448" rx="145" ry="80" fill="#ff2338" opacity=".22" filter="url(#glow)"/>
+  <ellipse cx="865" cy="448" rx="145" ry="80" fill="#ff2338" opacity=".22" filter="url(#glow)"/>
+  <path d="M215 394c75-31 163-27 249 18l-49 91-166-15z" fill="#f7f9fb" stroke="#555f6b" stroke-width="8"/>
+  <path d="M985 394c-75-31-163-27-249 18l49 91 166-15z" fill="#f7f9fb" stroke="#555f6b" stroke-width="8"/>
+  <path d="m241 418 184 15-34 43-130-12zM959 418l-184 15 34 43 130-12z" fill="url(#red)"/>
+  <path d="M470 431h260l-32 104H502z" fill="#090b0e" stroke="#4b535d" stroke-width="6"/>
+  <path d="M518 455h164M512 481h176M505 507h190" stroke="#6c7580" stroke-width="8"/>
+  <path d="M172 557h856" stroke="#bd0013" stroke-width="9"/>
+  <circle cx="600" cy="374" r="34" fill="#f7f9fb" stroke="#bd0013" stroke-width="9"/><path d="m600 352 15 22-15 22-15-22z" fill="#bd0013"/>
+  <text x="600" y="644" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="7" fill="#4c535c">LIGHTING SYSTEMS</text>
+</svg>

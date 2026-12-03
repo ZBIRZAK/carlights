@@ -1,0 +1,12 @@
+/* Placement intentionally mirrors the original Car Rearview right sidebar. */
+.site-shell{padding-right:76px!important;padding-bottom:0!important}
+.brand-rail{position:fixed!important;z-index:80!important;top:8px!important;right:10px!important;bottom:8px!important;left:auto!important;width:58px!important;height:auto!important;display:flex!important;flex-direction:column!important;border-radius:14px!important;background:#fff!important;border:1px solid #d3d5d8!important;overflow:hidden!important;box-shadow:0 12px 34px rgba(17,19,22,.16)!important}
+.brand-rail-label{min-height:55px!important;padding:8px 0!important;display:flex!important;flex-direction:column!important;border-bottom:1px solid #e1e3e5!important}
+.brand-rail-label span{writing-mode:horizontal-tb!important;transform:none!important;font-size:7px!important;letter-spacing:.1em!important}
+.brand-rail-scroll{width:100%!important;display:flex!important;flex:1!important;flex-direction:column!important;overflow-x:hidden!important;overflow-y:auto!important}
+.rail-brand{width:100%!important;min-width:0!important;min-height:56px!important;height:56px!important;padding:5px!important;display:grid!important;place-items:center!important;border-right:0!important;border-bottom:1px solid #eceeef!important;background:#fff!important}
+.rail-brand img{display:block;width:34px;height:34px;object-fit:contain;filter:grayscale(1);opacity:.72;transition:.18s ease}
+.rail-brand:hover img,.rail-brand.active img{filter:none;opacity:1;transform:scale(1.04)}
+.rail-brand small{display:none!important}.rail-brand.active{background:#f2f3f4!important;box-shadow:inset 3px 0 0 var(--red)}.rail-brand.active span{color:var(--red)!important}
+.rail-search{width:100%!important;min-width:0!important;min-height:52px!important;height:52px!important;border-left:0!important;border-top:1px solid #dedfe1!important}
+@media(max-width:650px){.site-shell{padding-right:68px!important}.brand-rail{right:6px!important;width:56px!important}.rail-brand{min-height:52px!important;height:52px!important}.rail-brand img{width:30px;height:30px}.brand-rail-label{min-height:48px!important}.brand-rail-label span{font-size:6px!important}}
